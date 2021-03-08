@@ -1,7 +1,7 @@
 In order to better facilitate resource pack support, the following is a ToDo list and notes on my current progress regarding model changes & fixes needed. There may be more needed, 
 
 #### **:: Texture Specific Issues ::**
-- [ ] **Fix Liquid Animation Problems:** Rabbit Hutch, Concrete Mixer, Chicken Farmer - The only hut blocks with non-broken liquid are the Shepherd's Hut and Citizen Hut. I wonder what broke them? Either way, fix.
+- [x] **Fix Liquid Animation Problems:** Rabbit Hutch, Concrete Mixer, Chicken Farmer - The only hut blocks with non-broken liquid are the Shepherd's Hut and Citizen Hut. I wonder what broke them? Either way, fix.
 - [ ] **Book & Scroll Textures:** Standardize the texture maps for books and scrolls used on huts such as the Library, School, University & Tavern
 
 #### **:: Model Rework ::** Blocks without notes simply need their textures adjusted for vanilla.
@@ -15,7 +15,7 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [ ] **Enchanters Tower Block** - Use vanilla enchanter texture over the cloth, perhaps?
 - [ ] **Hospital Hut Block** - The hospital is very similar to the enchanters block. May tweak.
 - [x] **Composter Hut Block** - Fix the broken texture mappings on the top portion.
-- [ ] **Composter Barrels** - Replace compost texture with vanilla
+- [x] **Composter Barrels** - Replace compost texture with vanilla
 - [x] **Mystical Site Block** - De-flatten table shape. Adjust to use vanilla textures.
 - [x] **Apiary Hut Block** - Various tweaks to the shape. Adjust textures. Fix some small model issues.
 - [x] **Tavern & Barrel Blocks** - Fix z-fighting issue on hoops.
@@ -26,7 +26,7 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [ ] **Fletcher's Hut Block** - Same issue as above.
 - [ ] **Sawmill Hut Block**
 - [ ] **Plantation Hut Block** - the sugar cane texture mapping is slightly broken in some packs. May not fix.
-- [ ] **Warehouse Hut Block**
+- [x] **Warehouse Hut Block**
 - [ ] **Glassblower Hut Block** -
 - [ ] **Farm Hut Block** - The pitchfork and the hoe are broken with resource packs.
 - [ ] **Field Block** - Love the field block. May tweak it to use villager clothing & hay, however.
