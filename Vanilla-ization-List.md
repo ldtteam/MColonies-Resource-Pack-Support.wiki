@@ -14,7 +14,8 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [x] **Blacksmith Hut Block** - Use vanilla Anvil textures.
 - [ ] **Enchanters Tower Block** - Use vanilla enchanter texture over the cloth, perhaps?
 - [ ] **Hospital Hut Block** - The hospital is very similar to the enchanters block. May tweak.
-- [x] **Composter Hut Block ** - Fix the broken texture mappings on the top portion.
+- [x] **Composter Hut Block** - Fix the broken texture mappings on the top portion.
+- [ ] **Composter Barrels** - Replace compost texture with vanilla
 - [x] **Mystical Site Block** - De-flatten table shape. Adjust to use vanilla textures.
 - [x] **Apiary Hut Block** - Various tweaks to the shape. Adjust textures. Fix some small model issues.
 - [x] **Tavern & Barrel Blocks** - Fix z-fighting issue on hoops.
