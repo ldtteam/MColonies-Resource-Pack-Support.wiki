@@ -35,3 +35,4 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [ ] **Mechanics Hut Block**
 - [ ] **Rabbit's Hut Block** - The carrots need to use the item texture and not be modeled. Broken in resource packs. Chest texture mapping needs fixed, the lid is backwards.
 - [ ] **Swineherd** - ?? The chest lid texture mapping is also backwards on this.
+- [x] **Racks** - blocks to vanilla textures
