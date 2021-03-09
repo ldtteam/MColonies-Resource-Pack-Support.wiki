@@ -2,7 +2,7 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 
 #### **:: Texture Specific Issues ::**
 - [x] **Fix Liquid Animation Problems:** Rabbit Hutch, Concrete Mixer, Chicken Farmer - The only hut blocks with non-broken liquid are the Shepherd's Hut and Citizen Hut. I wonder what broke them? Either way, fix.
-- [ ] **Book & Scroll Textures:** Standardize the texture maps for books and scrolls used on huts such as the Library, School, University & Tavern
+- [x] **Book & Scroll Textures:** Standardize the texture maps for books and scrolls used on huts such as the Library, School, University & Tavern
 
 #### **:: Model Rework ::** Blocks without notes simply need their textures adjusted for vanilla.
 - [ ] **Mine Hut Block** - Make Drawers 3D, fix gold & quartz textures, fix floating mine sign.
@@ -19,7 +19,7 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [x] **Mystical Site Block** - De-flatten table shape. Adjust to use vanilla textures.
 - [x] **Apiary Hut Block** - Various tweaks to the shape. Adjust textures. Fix some small model issues.
 - [x] **Tavern & Barrel Blocks** - Fix z-fighting issue on hoops.
-- [ ] **University Hut Block**
+- [x] **University Hut Block**
 - [ ] **School Hut Block**
 - [ ] **Archery Hut Block** - Bows are severely broken using a resource pack. The arrows also have some small problems. May need to re-work the model in a major way to account for this. Bows are not stored strung, anyway. It ruins the string.
 - - Potential Adjustments - perhaps using a stick and string for an unstrung bow? Adjust to use the vanilla Target texture, add a quiver shape to replace arrows?
