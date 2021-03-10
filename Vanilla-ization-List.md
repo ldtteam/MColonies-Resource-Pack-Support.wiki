@@ -20,7 +20,7 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [x] **Apiary Hut Block** - Various tweaks to the shape. Adjust textures. Fix some small model issues.
 - [x] **Tavern & Barrel Blocks** - Fix z-fighting issue on hoops.
 - [x] **University Hut Block**
-- [x] **Chiekcn Herder Hut Block** - Changed chicken to use the vanilla chicken instead of a 40x40 (wth?!) copy of the texture, change grass to hay
+- [x] **Chicken Herder Hut Block** - Changed chicken to use the vanilla chicken instead of a 40x40 (wth?!) copy of the texture, change grass to hay
 - [ ] **School Hut Block**
 - [ ] **Archery Hut Block** - Bows are severely broken using a resource pack. The arrows also have some small problems. May need to re-work the model in a major way to account for this. Bows are not stored strung, anyway. It ruins the string.
 - - Potential Adjustments - perhaps using a stick and string for an unstrung bow? Adjust to use the vanilla Target texture, add a quiver shape to replace arrows?
