@@ -31,7 +31,7 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [ ] **Glassblower Hut Block** -
 - [ ] **Farm Hut Block** - The pitchfork and the hoe are broken with resource packs.
 - [ ] **Concrete Mixer Hut Block**
-- [ ] **Flower Shop Block**
+- [x] **Flower Shop Block**
 - [ ] **Stash & Postbox** - These may be too modern in style, may simply change for personal packs, however.
 - [ ] **Mechanics Hut Block**
 - [ ] **Rabbit's Hut Block** - The carrots need to use the item texture and not be modeled. Broken in resource packs. Chest texture mapping needs fixed, the lid is backwards.
