@@ -8,7 +8,7 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [ ] **Mine Hut Block** - Make Drawers 3D, fix gold & quartz textures, fix floating mine sign.
 - [x] **Citizen Hut Block** - Replace textured tablecloth with 3D cloth, adjust table shape.
 - [ ] **Builder Hut Block** - Adjust textures, rework shape.
-- [ ] **Restaurant Hut Block** - Adjust to use cauldron textures, rework front shape slightly in order to use animated Vanilla flame texture.
+- [x] **Restaurant Hut Block** - Adjust to use cauldron textures, rework front shape slightly in order to use animated Vanilla flame texture.
 - [x] **Bakery Hut Block** - Adjust texture mapping in order to use vanilla textures. Fix z-fighting on lid.
 - [x] **Fishermen Hut Block** - Rework shape to be less square, 3D-ize the fish.
 - [x] **Blacksmith Hut Block** - Use vanilla Anvil textures.
