@@ -22,6 +22,8 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [x] **Library Hut Block** - General rework of the model. My old one was quite bland.
 - [x] **Archery Hut Block** - Bows are severely broken using a resource pack. The arrows also have some small problems. May need to re-work the model in a major way to account for this. Bows are not stored strung, anyway. It ruins the string.
 - - Potential Adjustments - perhaps using a stick and string for an unstrung bow? Adjust to use the vanilla Target texture, add a quiver shape to replace arrows?
+- [x] **Fletcher's Hut Block** - Same issue as above.
+- [x] **Glassblower Hut Block**
 - [x] **Sawmill Hut Block**
 - [x] **Warehouse Hut Block**
 - [x] **Flower Shop Block**
@@ -33,8 +35,6 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [ ] **Builder Hut Block** - Adjust textures, rework shape.
 - [ ] **Enchanters Tower Block** - Use vanilla enchanter texture over the cloth, perhaps?
 - [ ] **Hospital Hut Block** - The hospital is very similar to the enchanters block. May tweak.
-- [ ] **Fletcher's Hut Block** - Same issue as above.
-- [ ] **Glassblower Hut Block**
 - [ ] **Farm Hut Block** - The pitchfork and the hoe are broken with resource packs.
 - [ ] **Concrete Mixer Hut Block**
 - [ ] **Rabbit's Hut Block** - The carrots need to use the item texture and not be modeled. Broken in resource packs. Chest texture mapping needs fixed, the lid is backwards.
