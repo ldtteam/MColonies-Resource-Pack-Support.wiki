@@ -29,6 +29,7 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [x] **Flower Shop Block**
 - [x] **Mechanics Hut Block**
 - [x] **Racks** - blocks to vanilla textures
+- [x] **Concrete Mixer Hut Block**
 
 #### In Progress
 - [ ] **Mine Hut Block** - Make Drawers 3D, fix gold & quartz textures, fix floating mine sign.
@@ -37,7 +38,6 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [ ] **Hospital Hut Block** - The hospital is very similar to the enchanters block. May tweak.
 - [ ] **Farm Hut Block** - The pitchfork and the hoe are broken with resource packs.
 - [ ] **Forester Hut Block** - The axe is broken with resource packs.
-- [ ] **Concrete Mixer Hut Block**
 - [ ] **Rabbit's Hut Block** - The carrots need to use the item texture and not be modeled. Broken in resource packs. Chest texture mapping needs fixed, the lid is backwards.
 - [ ] **Swineherd** - ?? The chest lid texture mapping is also backwards on this.
 
