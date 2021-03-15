@@ -36,6 +36,7 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [ ] **Enchanters Tower Block** - Use vanilla enchanter texture over the cloth, perhaps?
 - [ ] **Hospital Hut Block** - The hospital is very similar to the enchanters block. May tweak.
 - [ ] **Farm Hut Block** - The pitchfork and the hoe are broken with resource packs.
+- [ ] **Forester Hut Block** - The axe is broken with resource packs.
 - [ ] **Concrete Mixer Hut Block**
 - [ ] **Rabbit's Hut Block** - The carrots need to use the item texture and not be modeled. Broken in resource packs. Chest texture mapping needs fixed, the lid is backwards.
 - [ ] **Swineherd** - ?? The chest lid texture mapping is also backwards on this.
@@ -43,4 +44,10 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 #### Potential Changes
 These may or may not happen, as these models are fine, just notes for myself (Imri)
 - [ ] **Stash & Postbox** - These may be too modern in style, may simply change for personal packs, however.
-- [ ] **Plantation Hut Block** - the sugar cane texture mapping is slightly broken in some packs. May not fix.
+- [ ] **Plantation Hut Block** - the sugar cane texture mapping is ~~slightly~~ **extremely** broken in ~~some~~ *most* packs. May need to fix.
+
+### Blockstates
+Blockstates can be used to vary the textures on blocks. I may go over the blocks listed below, after the main fixes are complete, and add a few random variations. Most hut blocks aren't used enough in a single colony to make this worthwhile.
+
+- Racks: Vary the blocks displayed
+- Citizen Hut: Vary the flower and mug/pot colors
