@@ -36,9 +36,9 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [x] **Shepherd Hut Block** - Adjusted shears
 - [x] **Swineherd** - ?? The chest lid texture mapping is also backwards on this.
 - [x] **Forester Hut Block** - The axe is broken with resource packs.
+- [x] **Mine Hut Block**
 
 #### In Progress
-- [ ] **Mine Hut Block** - Make Drawers 3D, fix gold & quartz textures, fix floating mine sign.
 - [ ] **Enchanters Tower Block** - Use vanilla enchanter texture over the cloth, perhaps?
 - [ ] **Hospital Hut Block** - The hospital is very similar to the enchanters block. May tweak.
 
