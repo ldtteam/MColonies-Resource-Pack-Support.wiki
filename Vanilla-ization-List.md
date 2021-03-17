@@ -6,6 +6,7 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 
 ### **:: Model Rework ::** Blocks without notes simply need their textures adjusted for vanilla.
 #### Completed
+- [x] **Builder Hut Block** - Adjust textures, rework shape.
 - [x] **Citizen Hut Block** - Replace textured tablecloth with 3D cloth, adjust table shape.
 - [x] **Restaurant Hut Block** - Adjust to use cauldron textures, rework front shape slightly in order to use animated Vanilla flame texture.
 - [x] **Bakery Hut Block** - Adjust texture mapping in order to use vanilla textures. Fix z-fighting on lid.
@@ -38,7 +39,6 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 
 #### In Progress
 - [ ] **Mine Hut Block** - Make Drawers 3D, fix gold & quartz textures, fix floating mine sign.
-- [ ] **Builder Hut Block** - Adjust textures, rework shape.
 - [ ] **Enchanters Tower Block** - Use vanilla enchanter texture over the cloth, perhaps?
 - [ ] **Hospital Hut Block** - The hospital is very similar to the enchanters block. May tweak.
 
