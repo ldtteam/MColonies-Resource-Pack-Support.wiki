@@ -50,5 +50,5 @@ These may or may not happen, as these models are fine, just notes for myself (Im
 ### Blockstates
 Blockstates can be used to vary the textures on blocks. I may go over the blocks listed below, after the main fixes are complete, and add a few random variations. Most hut blocks aren't used enough in a single colony to make this worthwhile.
 
-- Racks: Vary the blocks displayed
-- Citizen Hut: Vary the flower and mug/pot colors
+- [x] Racks: Vary the blocks displayed
+- [x] Citizen Hut: Vary the flower and mug/pot colors
