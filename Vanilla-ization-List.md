@@ -37,10 +37,10 @@ In order to better facilitate resource pack support, the following is a ToDo lis
 - [x] **Swineherd** - ?? The chest lid texture mapping is also backwards on this.
 - [x] **Forester Hut Block** - The axe is broken with resource packs.
 - [x] **Mine Hut Block**
-
-#### In Progress
-- [ ] **Enchanters Tower Block** - Use vanilla enchanter texture over the cloth, perhaps?
-- [ ] **Hospital Hut Block** - The hospital is very similar to the enchanters block. May tweak.
+- [x] **Enchanters Tower Block** - Use vanilla enchanter texture over the cloth, perhaps?
+- [x] **Hospital Hut Block** - The hospital is very similar to the enchanters block. May tweak.
+- [x] **Combat Academy**
+- [x] **Sifter**
 
 #### Potential Changes
 These may or may not happen, as these models are fine, just notes for myself (Imri)
